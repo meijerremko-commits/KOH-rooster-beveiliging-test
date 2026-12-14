@@ -8,9 +8,11 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <link rel="manifest" href="manifest.json">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='0%' y2='100%'><stop offset='0%' style='stop-color:%2387CEEB;stop-opacity:1' /><stop offset='100%' style='stop-color:%235B8FC7;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='180' height='180'/><circle cx='90' cy='50' r='20' fill='%23FFFFFF'/><path d='M 90 75 Q 75 90 75 110 Q 75 130 90 140 Q 105 130 105 110 Q 105 90 90 75' fill='%23FFFFFF'/><path d='M 90 120 L 70 100 M 90 120 L 110 100' stroke='%232B5A7A' stroke-width='3' stroke-linecap='round'/><polygon points='90,30 95,45 85,45' fill='%23FFD700'/></svg>">
-    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='0%' y2='100%'><stop offset='0%' style='stop-color:%2387CEEB;stop-opacity:1' /><stop offset='100%' style='stop-color:%235B8FC7;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='180' height='180' rx='40'/><circle cx='90' cy='50' r='20' fill='%23FFFFFF'/><path d='M 90 75 Q 75 90 75 110 Q 75 130 90 140 Q 105 130 105 110 Q 105 90 90 75' fill='%23FFFFFF'/><path d='M 90 120 L 70 100 M 90 120 L 110 100' stroke='%232B5A7A' stroke-width='3' stroke-linecap='round'/><polygon points='90,30 95,45 85,45' fill='%23FFD700'/></svg>">
+
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Rooster Techniek">
@@ -20,7 +22,7 @@
             font-family: 'Arial', 'Helvetica', sans-serif;
             margin: 0;
             padding: 0;
-            background: linear-gradient(135deg, #87CEEB 0%, #5B8FC7 100%);
+            background: linear-gradient(135deg, #4F7BA6 0%, #2B4F72 100%);
             color: #2B5A7A;
             min-height: 100vh;
         }
@@ -107,7 +109,7 @@
         .login-screen { 
             display: flex; 
             min-height: 100vh; 
-            background: linear-gradient(135deg, #87CEEB 0%, #5B8FC7 100%); 
+            background: linear-gradient(135deg, #4F7BA6 0%, #2B4F72 100%); 
             align-items: center; 
             justify-content: center;
         }
@@ -263,7 +265,7 @@
         .danger-zone h3 { color: #E74C3C; margin-top: 0; font-weight: 700; }
         .small-text { font-size: 12px; color: #5B8FC7; }
         #mainApp {
-            background: linear-gradient(135deg, #87CEEB 0%, #5B8FC7 100%);
+            background: linear-gradient(135deg, #4F7BA6 0%, #2B4F72 100%);
         }
         
         /* MOBIEL RESPONSIVE */
@@ -299,12 +301,42 @@
             .modal-buttons button { width: 100% !important; padding: 10px; }
             .warning-box, .info-box { font-size: 12px; padding: 10px; }
         }
+    
+
+        /* ===== TESTONTWERP 2.7: rustiger, PCO-geïnspireerd ===== */
+        :root { --ko-blue:#285b7d; --ko-blue-dark:#1d405b; --ko-accent:#4d8eb5; --ko-bg:#f3f6fa; --ko-border:#dce5ed; --ko-text:#263746; }
+        body { background:var(--ko-bg); color:var(--ko-text); }
+        #mainApp { background:transparent !important; min-height:100vh; padding-top:48px; }
+        #mainApp > div:first-child { background:#fff; border:1px solid var(--ko-border); border-radius:14px; padding:16px 20px; margin-bottom:22px !important; box-shadow:0 2px 8px rgba(27,55,77,.06); }
+        #mainApp h1 { color:var(--ko-blue-dark); text-shadow:none; letter-spacing:.2px; font-size:27px; }
+        #mainApp .subtitle { color:#6b7d8c; letter-spacing:0; font-weight:500; }
+        #mainApp h2 { color:var(--ko-blue-dark); border-bottom:1px solid var(--ko-border); padding-bottom:11px; }
+        #mainApp .card, #mainApp .service-card, #mainApp .stat-card { background:#fff; border:1px solid var(--ko-border); border-radius:12px; box-shadow:0 2px 7px rgba(27,55,77,.045); }
+        #mainApp .card { padding:22px; }
+        #mainApp .service-card { padding:18px; }
+        #mainApp .team-member { background:#fff; border:1px solid var(--ko-border); border-radius:9px; }
+        #mainApp .tabs { gap:5px; border-bottom:1px solid var(--ko-border); overflow-x:auto; padding:0 4px; scrollbar-width:thin; }
+        #mainApp .tab-btn { color:#627687; border-bottom:3px solid transparent; white-space:nowrap; margin:0; border-radius:8px 8px 0 0; }
+        #mainApp .tab-btn:hover { background:#edf3f7; color:var(--ko-blue-dark); transform:none; box-shadow:none; }
+        #mainApp .tab-btn.active { color:var(--ko-blue-dark); background:#eaf2f8; border-bottom-color:var(--ko-accent); }
+        #mainApp button { border-radius:8px; box-shadow:none; }
+        #mainApp button:hover { transform:translateY(-1px); box-shadow:0 3px 8px rgba(27,55,77,.12); }
+        #mainApp input, #mainApp select, #mainApp textarea { border:1px solid #cbd8e2; border-radius:8px; color:var(--ko-text); }
+        #mainApp input:focus, #mainApp select:focus, #mainApp textarea:focus { border-color:var(--ko-accent); box-shadow:0 0 0 3px rgba(77,142,181,.13); }
+        #mainApp .stat-card { padding:20px 14px; }
+        #mainApp .stat-number { color:var(--ko-blue); }
+        #mainApp .stat-label { color:#6b7d8c; }
+        #ko-test-ribbon { position:fixed; z-index:20000; top:0; left:0; right:0; min-height:34px; display:flex; align-items:center; justify-content:center; padding:6px 12px; background:#fff2cc; border-bottom:1px solid #e6c66b; color:#684b08; font:600 12px Arial,sans-serif; text-align:center; }
+        @media(max-width:600px) { #mainApp { padding:48px 10px 12px; } #mainApp > div:first-child { padding:12px; } #mainApp h1 { font-size:21px; } #mainApp .card { padding:15px; } }
+
     </style>
 </head>
 <body>
+<div id="ko-test-ribbon">TESTVERSIE · Kijk Omhoog · Gebruik hiervoor nog geen echte roosterwijzigingen</div>
 
 <div id="loginScreen" class="login-screen">
     <div class="login-box" style="max-width: 380px; margin: 40px auto 0; text-align: center;">
+        <img src="data:image/jpeg;base64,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" alt="Kijk Omhoog" style="width: 72px; height: 72px; border-radius: 14px; margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.25);">
         <h1 style="margin-bottom: 4px;">Rooster Techniek</h1>
         <p class="subtitle" style="margin-top: 0;">Kijk Omhoog</p>
 
@@ -341,6 +373,9 @@
             </div>
             <div style="margin-bottom: 8px;">Beheerder, eerste keer?
                 <button style="background: none; border: none; color: #2B5A7A; text-decoration: underline; cursor: pointer; font-size: 13px;" onclick="cleanResetAndSetup()">Admin Setup</button>
+            </div>
+            <div style="margin-bottom: 8px;">
+                <button style="background: none; border: none; color: #2B5A7A; text-decoration: underline; cursor: pointer; font-size: 13px;" onclick="showHandleiding()">📖 Handleiding voor nieuwe leden</button>
             </div>
             <div>
                 <button style="background: none; border: none; color: #888; text-decoration: underline; cursor: pointer; font-size: 12px;" onclick="showPrivacy()">Privacy & GDPR</button>
@@ -431,6 +466,31 @@
             <input type="tel" id="regPhone" placeholder="+31 6 12345678">
         </div>
         <div class="form-group">
+            <label>Mijn hoofdtaak in het team</label>
+            <select id="regRol">
+                <option value="">-- Kies --</option>
+                <option value="Video">Video (livestream)</option>
+                <option value="Geluid">Geluid</option>
+                <option value="Multimedia">Multimedia</option>
+                <option value="Licht">Licht</option>
+                <option value="Senior">Senior (regisseur)</option>
+                <option value="Ondersteuning">Ondersteuning</option>
+                <option value="Weet ik nog niet">Weet ik nog niet</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Tweede rol (optioneel)</label>
+            <select id="regRol2">
+                <option value="Geen">Geen</option>
+                <option value="Video">Video (livestream)</option>
+                <option value="Geluid">Geluid</option>
+                <option value="Multimedia">Multimedia</option>
+                <option value="Licht">Licht</option>
+                <option value="Senior">Senior (regisseur)</option>
+                <option value="Ondersteuning">Ondersteuning</option>
+            </select>
+        </div>
+        <div class="form-group">
             <label>Geboortedatum</label>
             <input type="date" id="regBirthDate">
         </div>
@@ -446,8 +506,13 @@
 <div class="container" id="mainApp" style="display: none;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
         <div>
-            <h1>Rooster Techniek</h1>
-            <p class="subtitle">Kijk Omhoog</p>
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <img src="data:image/jpeg;base64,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" alt="Kijk Omhoog" style="width: 44px; height: 44px; border-radius: 10px;">
+                <div>
+                    <h1 style="margin: 0;">Rooster Techniek</h1>
+                    <p class="subtitle" style="margin: 0;">Kijk Omhoog</p>
+                </div>
+            </div>
         </div>
         <button onclick="handleLogout()">Uitloggen</button>
     </div>
@@ -474,9 +539,9 @@
                     <div class="stat-number" id="serviceCount">0</div>
                     <div class="stat-label">Diensten</div>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card" onclick="showBlockoutOverview()" style="cursor: pointer;" title="Bekijk wie wanneer niet kan">
                     <div class="stat-number" id="blockoutCount">0</div>
-                    <div class="stat-label">Block-outs</div>
+                    <div class="stat-label">Block-outs <small style="opacity: 0.7;">(tik voor details)</small></div>
                 </div>
             </div>
 
@@ -548,6 +613,7 @@
         <div class="card" id="cardBeschikbaarheid">
             <h2>Beschikbaarheid</h2>
             <p style="color: #666; margin-bottom: 15px; font-size: 13px;">Geef hier de datums aan waarop je niet kunt draaien.</p>
+            <div id="myMaxBox" style="margin: 10px 0;"></div>
             <button class="primary" onclick="openBlockoutModal()" style="margin-bottom: 15px;">+ Block-out toevoegen</button>
             <div id="myBlockouts"></div>
         </div>
@@ -706,7 +772,30 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script>
 // ===== VERSIE (controleer dit op elk apparaat) =====
-const APP_VERSION = 'v37 TEST telefoon apart';
+const APP_VERSION = '2.7-test';
+document.addEventListener('DOMContentLoaded', () => {
+    const dienstenBtn = document.querySelector("button[onclick=\"switchAdminTab('services')\"]");
+    if (dienstenBtn && !document.querySelector("button[onclick^=\"switchAdminTab('afs')\"]")) {
+        const b = document.createElement('button');
+        b.className = 'tab-btn';
+        b.textContent = '📅 Afspraken';
+        b.setAttribute('onclick', "switchAdminTab('afs'); renderAfsAdmin();");
+        dienstenBtn.insertAdjacentElement('afterend', b);
+    }
+    const matrixTab = document.getElementById('matrixTab');
+    if (matrixTab && !document.getElementById('afsTab')) {
+        const div = document.createElement('div');
+        div.id = 'afsTab';
+        div.className = 'tab-content';
+        div.innerHTML = '<div id="afsContent"></div>';
+        matrixTab.insertAdjacentElement('afterend', div);
+    }
+    const card = document.getElementById('cardDiensten');
+    if (card && !document.getElementById('myAfspraken')) {
+        card.insertAdjacentHTML('afterbegin', '<div id="myAfspraken"></div>');
+    }
+});
+
 document.addEventListener('DOMContentLoaded', () => {
     const tag = document.createElement('div');
     tag.textContent = 'versie ' + APP_VERSION;
@@ -731,18 +820,22 @@ const auth = firebase.auth();
 const ADMIN_EMAIL = 'remko_meijer@hotmail.com';
 
 // Admin logt eenmalig per apparaat in met e-mail en wachtwoord (Firebase)
-async function ensureAdminSignIn() {
-    if (auth.currentUser && auth.currentUser.email === ADMIN_EMAIL) return true;
-    const pw = prompt('Firebase-wachtwoord van de beheerder (eenmalig per apparaat):');
+async function ensureSignIn(email, rol) {
+    if (auth.currentUser && auth.currentUser.email === email) return true;
+    const pw = prompt('Firebase-wachtwoord van ' + rol + ' (eenmalig per apparaat):');
     if (!pw) return false;
     try {
-        await auth.signInWithEmailAndPassword(ADMIN_EMAIL, pw);
+        await auth.signInWithEmailAndPassword(email, pw);
         return true;
     } catch (err) {
         console.error('Firebase-inlog mislukt:', err);
         showModal('Fout', '❌ Het wachtwoord klopt niet. Probeer het opnieuw.', [{ text: 'OK', action: closeModal }]);
         return false;
     }
+}
+
+async function ensureAdminSignIn() {
+    return ensureSignIn(ADMIN_EMAIL, 'de beheerder');
 }
 
 const DATA_PATHS = {
@@ -867,6 +960,8 @@ function dedupeList(key, arr) {
 // ===== BLOKKERINGEN: elk een eigen record met eigen ID =====
 function readBlockouts(snap) {
     const raw = snap.val() || {};
+    const now = new Date();
+    const todayStr = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
     const keys = Object.keys(raw).sort((a, b) => {
         const aOk = raw[a] && raw[a].id === a ? 0 : 1;
         const bOk = raw[b] && raw[b].id === b ? 0 : 1;
@@ -878,6 +973,11 @@ function readBlockouts(snap) {
     keys.forEach(k => {
         const item = raw[k];
         if (!item || typeof item !== 'object') { updates[k] = null; return; }
+        // Blokkeringen van dagen die al geweest zijn: alleen de beheerder ruimt ze op
+        if (item.date && item.date < todayStr) {
+            if (isAdminSignedIn()) updates[k] = null;
+            return;
+        }
         const dupKey = (item.email || '') + '|' + item.date;
         if (seen.has(dupKey)) { updates[k] = null; return; }
         seen.add(dupKey);
@@ -958,6 +1058,15 @@ function saveServicesDiff(value) {
     oldById.forEach((_, id) => { if (!newIds.has(id)) updates[id] = null; });
     list.forEach(s => { if (oldById.get(s.id) !== canonical(s)) updates[s.id] = s; });
 
+    if (auth.currentUser && auth.currentUser.email) {
+        Object.keys(updates).forEach(id => {
+            const item = updates[id];
+            const oudItem = (lastSynced.services || []).find(x => x.id === id);
+            const actie = item === null ? 'verwijderd' : (oldById.has(id) ? 'gewijzigd' : 'toegevoegd');
+            const dienst = item ? (item.date + ' ' + item.time) : (oudItem ? (oudItem.date + ' ' + oudItem.time) : '');
+            db.ref('rooster/log').push({ when: new Date().toISOString(), door: auth.currentUser.email, actie: actie, dienst: dienst }).catch(() => {});
+        });
+    }
     lastSynced.services = list;
     console.log('[DIENST] op server schrijven:', Object.keys(updates).length, 'wijzigingen', updates);
     if (Object.keys(updates).length) {
@@ -1083,8 +1192,290 @@ function attachPhoneListener() {
 }
 
 auth.onAuthStateChanged(u => {
-    if (u && u.email === ADMIN_EMAIL) attachPhoneListener();
+    if (u && u.email === ADMIN_EMAIL) {
+        attachPhoneListener();
+        db.ref(DATA_PATHS.blockouts).once('value', snap => readBlockouts(snap));
+        setTimeout(showEditorChanges, 1500);
+    }
 });
+
+// ===== MAXIMUM PER MAAND PER LID =====
+const MAX_PATH = 'rooster/maxPerMaand';
+let memberMax = {};
+
+function maxFor(memberId) {
+    return memberMax[memberId] !== undefined ? memberMax[memberId] : 1;
+}
+
+function setMyMax(value) {
+    if (!currentUser || !currentUser.id) return;
+    const n = Number(value);
+    memberMax[currentUser.id] = n;
+    db.ref(MAX_PATH + '/' + currentUser.id).set(n).catch(err => {
+        console.error('Maximum opslaan mislukt:', err);
+        showModal('Fout', '❌ Opslaan van je maximum is mislukt. Probeer het opnieuw.', [{ text: 'OK', action: closeModal }]);
+    });
+    renderTeamView();
+}
+
+db.ref(MAX_PATH).on('value', snap => {
+    memberMax = snap.val() || {};
+    refreshAfterRemoteChange();
+}, err => console.error('Maximum lezen mislukt:', err));
+
+// Overzicht van wijzigingen door anderen (bijv. de editor) sinds het laatste bezoek van de beheerder
+function showEditorChanges() {
+    const seen = localStorage.getItem('rooster_log_seen') || '1970-01-01T00:00:00.000Z';
+    db.ref('rooster/log').limitToLast(300).once('value', snap => {
+        const alle = Object.values(snap.val() || {});
+        const nieuw = alle.filter(x => x && x.when > seen && x.door !== ADMIN_EMAIL);
+        localStorage.setItem('rooster_log_seen', new Date().toISOString());
+        if (!nieuw.length) return;
+        const regels = nieuw.sort((a, b) => a.when.localeCompare(b.when)).map(x => {
+            const tijd = new Date(x.when).toLocaleString('nl-NL', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+            return `<div style="padding: 6px 0; border-bottom: 1px solid #eee;"><strong>${tijd}</strong> · ${x.door}<br><span style="color: #555;">dienst ${x.actie}: ${x.dienst || '–'}</span></div>`;
+        }).join('');
+        let overlay = document.getElementById('changesOverlay');
+        if (overlay) overlay.remove();
+        overlay = document.createElement('div');
+        overlay.id = 'changesOverlay';
+        overlay.innerHTML = `
+            <div style="position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 10001;">
+                <div style="background: white; border-radius: 12px; padding: 20px; width: 92%; max-width: 480px; max-height: 85vh; overflow-y: auto;">
+                    <h2 style="margin-top: 0; color: #2B5A7A;">Wijzigingen sinds je laatste bezoek</h2>
+                    ${regels}
+                    <button onclick="document.getElementById('changesOverlay').remove()" style="width: 100%; padding: 12px; margin-top: 12px; border: none; border-radius: 6px; background: #2B5A7A; color: white; font-weight: bold; cursor: pointer;">Sluiten</button>
+                </div>
+            </div>`;
+        document.body.appendChild(overlay);
+    });
+}
+
+// ===== AFSPRAKEN (teamoverleg e.d.) =====
+const AFS_PATH = 'rooster/afspraken';
+const ANT_PATH = 'rooster/antwoorden';
+let afspraken = {};
+let antwoorden = {};
+
+function afsTodayStr() {
+    const n = new Date();
+    return n.getFullYear() + '-' + String(n.getMonth() + 1).padStart(2, '0') + '-' + String(n.getDate()).padStart(2, '0');
+}
+
+function uitgenodigd(a, memberId) {
+    return a.iedereen === true || !!(a.genodigden && a.genodigden[memberId]);
+}
+
+function setAfspraakAntwoord(aid, status, reden) {
+    if (!currentUser || !currentUser.id) return;
+    const item = { status: status, reden: reden || '', when: new Date().toISOString() };
+    antwoorden[aid] = antwoorden[aid] || {};
+    antwoorden[aid][currentUser.id] = item;
+    db.ref(ANT_PATH + '/' + aid + '/' + currentUser.id).set(item).catch(err => {
+        console.error('Antwoord opslaan mislukt:', err);
+        showModal('Fout', '❌ Opslaan van je antwoord is mislukt. Probeer het opnieuw.', [{ text: 'OK', action: closeModal }]);
+    });
+    renderMyAfspraken();
+}
+
+function afsKanNiet(aid) {
+    const reden = prompt('Reden (optioneel):', '');
+    if (reden === null) return;
+    setAfspraakAntwoord(aid, 'komt niet', reden.trim());
+}
+
+function renderMyAfspraken() {
+    const box = document.getElementById('myAfspraken');
+    if (!box || !currentUser || !currentUser.id) return;
+    const vandaag = afsTodayStr();
+    const lijst = Object.entries(afspraken)
+        .map(([id, a]) => Object.assign({ id: id }, a))
+        .filter(a => a.date >= vandaag && uitgenodigd(a, currentUser.id))
+        .sort((x, y) => (x.date + x.time).localeCompare(y.date + y.time));
+    if (!lijst.length) { box.innerHTML = ''; return; }
+    box.innerHTML = '<h3 style="color: #2B5A7A; margin: 0 0 8px;">Afspraken</h3>' + lijst.map(a => {
+        const mijn = (antwoorden[a.id] || {})[currentUser.id];
+        let status = 'Nog niet gereageerd';
+        let kleur = '#999';
+        if (mijn && mijn.status === 'komt') { status = 'Je komt'; kleur = '#27AE60'; }
+        if (mijn && mijn.status === 'komt niet') { status = 'Je kan niet' + (mijn.reden ? ' (' + mijn.reden + ')' : ''); kleur = '#c0392b'; }
+        return `<div style="padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-left: 4px solid #2B5A7A; border-radius: 8px; background: #f8fbff;">
+            <strong>${a.titel}</strong><br>
+            <span style="font-size: 13px;">${formatDutchDate(a.date)} • ${a.time} uur</span>
+            ${a.omschrijving ? '<div style="font-size: 13px; color: #555; margin-top: 4px;">' + a.omschrijving + '</div>' : ''}
+            <div style="font-size: 13px; font-weight: bold; color: ${kleur}; margin: 6px 0;">${status}</div>
+            <div style="display: flex; gap: 8px;">
+                <button onclick="setAfspraakAntwoord('${a.id}', 'komt')" style="flex: 1; padding: 8px; border: none; border-radius: 6px; background: #27AE60; color: white; font-weight: bold; cursor: pointer;">✅ Ik kom</button>
+                <button onclick="afsKanNiet('${a.id}')" style="flex: 1; padding: 8px; border: none; border-radius: 6px; background: #E74C3C; color: white; font-weight: bold; cursor: pointer;">❌ Ik kan niet</button>
+            </div>
+        </div>`;
+    }).join('');
+}
+
+function afsToggleLeden() {
+    const kies = document.querySelector('input[name="afsScope"]:checked').value === 'kies';
+    document.getElementById('afsLedenBox').style.display = kies ? 'block' : 'none';
+}
+
+function afsCreate() {
+    const titel = document.getElementById('afsTitel').value.trim();
+    const datum = document.getElementById('afsDatum').value;
+    const tijd = document.getElementById('afsTijd').value;
+    const omschr = document.getElementById('afsOmschr').value.trim();
+    const scope = document.querySelector('input[name="afsScope"]:checked').value;
+    if (!titel || !datum || !tijd) {
+        showModal('Let op', 'Vul titel, datum en tijd in.', [{ text: 'OK', action: closeModal }]);
+        return;
+    }
+    const a = { titel: titel, date: datum, time: tijd, omschrijving: omschr, aangemaakt: new Date().toISOString() };
+    if (scope === 'iedereen') {
+        a.iedereen = true;
+    } else {
+        a.genodigden = {};
+        document.querySelectorAll('.afsLid:checked').forEach(c => { a.genodigden[c.value] = true; });
+        if (!Object.keys(a.genodigden).length) {
+            showModal('Let op', 'Kies minstens één persoon, of kies "Iedereen".', [{ text: 'OK', action: closeModal }]);
+            return;
+        }
+    }
+    const id = db.ref(AFS_PATH).push().key;
+    a.id = id;
+    db.ref(AFS_PATH + '/' + id).set(a).then(() => {
+        document.getElementById('afsTitel').value = '';
+        document.getElementById('afsOmschr').value = '';
+        showModal('Klaar', '✅ Afspraak aangemaakt.', [{ text: 'OK', action: closeModal }]);
+    }).catch(err => {
+        console.error('Afspraak opslaan mislukt:', err);
+        showModal('Fout', '❌ Opslaan van de afspraak is mislukt.', [{ text: 'OK', action: closeModal }]);
+    });
+}
+
+function afsDelete(aid) {
+    if (!confirm('Afspraak verwijderen? De antwoorden worden ook verwijderd.')) return;
+    Promise.all([db.ref(AFS_PATH + '/' + aid).remove(), db.ref(ANT_PATH + '/' + aid).remove()])
+        .catch(err => console.error('Verwijderen mislukt:', err));
+}
+
+// Mail met de uitnodiging voor een afspraak (adressen in BCC)
+function mailAfspraak(aid) {
+    const a = afspraken[aid];
+    if (!a) return;
+    const ontvangers = allTeam.filter(m => m.email && !m.admin && m.role && m.role !== 'Pending' && uitgenodigd(a, m.id));
+    if (!ontvangers.length) {
+        showModal('Let op', 'Er zijn nog geen uitgenodigde leden bij deze afspraak.', [{ text: 'OK', action: closeModal }]);
+        return;
+    }
+    const emails = [...new Set(ontvangers.map(m => m.email))];
+    const dag = formatDutchDate(a.date);
+    const subject = 'Uitnodiging: ' + a.titel + ' op ' + dag;
+    const body =
+        'Beste teamleden,\n\n' +
+        'Hierbij een uitnodiging voor:\n\n' +
+        a.titel + '\n' +
+        dag + ' om ' + a.time + ' uur\n' +
+        (a.omschrijving ? a.omschrijving + '\n' : '') +
+        '\nKun je erbij zijn? Geef dit dan aan in de app, bij Mijn diensten.\n' +
+        'https://meijerremko-commits.github.io/KOH-rooster/\n\n' +
+        'Met vriendelijke groet,\n' +
+        'Remko Meijer';
+    window.location.href = 'mailto:?cc=techniek%40kijkomhoog.com&bcc=' + encodeURIComponent(emails.join(',')) +
+        '&subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+}
+
+function renderAfsAdmin() {
+    const box = document.getElementById('afsContent');
+    if (!box) return;
+    const leden = allTeam.filter(m => !m.admin && m.role && m.role !== 'Pending')
+        .sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+    const lijst = Object.entries(afspraken)
+        .map(([id, a]) => Object.assign({ id: id }, a))
+        .sort((x, y) => (x.date + x.time).localeCompare(y.date + y.time));
+    const ledenHtml = leden.map(m => `<label style="display: block; font-size: 13px; padding: 2px 0;"><input type="checkbox" class="afsLid" value="${m.id}"> ${m.name}</label>`).join('');
+    let html = `<h2 style="color: #2B5A7A; margin-top: 0;">Afspraken</h2>
+        <div style="background: #f8fbff; padding: 14px; border-radius: 8px; border: 1px solid #ddd;">
+            <div class="form-group"><label>Titel</label><input type="text" id="afsTitel" placeholder="bijv. Teamoverleg"></div>
+            <div class="form-group"><label>Datum</label><input type="date" id="afsDatum"></div>
+            <div class="form-group"><label>Tijd</label><input type="time" id="afsTijd" value="19:30"></div>
+            <div class="form-group"><label>Omschrijving (optioneel)</label><textarea id="afsOmschr" rows="2"></textarea></div>
+            <div class="form-group">
+                <label>Wie uitnodigen?</label>
+                <label style="display: block;"><input type="radio" name="afsScope" value="iedereen" checked onchange="afsToggleLeden()"> Iedereen in het team</label>
+                <label style="display: block;"><input type="radio" name="afsScope" value="kies" onchange="afsToggleLeden()"> Kies personen</label>
+                <div id="afsLedenBox" style="display: none; max-height: 160px; overflow-y: auto; margin-top: 6px; padding: 6px; border: 1px solid #eee; border-radius: 6px;">${ledenHtml}</div>
+            </div>
+            <button onclick="afsCreate()" style="width: 100%; padding: 12px; border: none; border-radius: 6px; background: #2B5A7A; color: white; font-weight: bold; cursor: pointer;">Afspraak aanmaken</button>
+        </div>`;
+    lijst.forEach(a => {
+        const ant = antwoorden[a.id] || {};
+        const uit = leden.filter(m => uitgenodigd(a, m.id));
+        const komt = uit.filter(m => ant[m.id] && ant[m.id].status === 'komt');
+        const kanNiet = uit.filter(m => ant[m.id] && ant[m.id].status === 'komt niet');
+        const geen = uit.filter(m => !ant[m.id]);
+        const rij = (m, kleur, tekst) => `<div style="font-size: 13px; padding: 3px 0;"><span style="color: ${kleur}; font-weight: bold;">${tekst}</span> ${m.name}${ant[m.id] && ant[m.id].reden ? ' – ' + ant[m.id].reden : ''}</div>`;
+        html += `<div style="margin-top: 14px; padding: 12px; border: 1px solid #ddd; border-left: 4px solid #2B5A7A; border-radius: 8px; background: white;">
+            <strong>${a.titel}</strong> <span style="color: #666; font-size: 13px;">${formatDutchDate(a.date)} • ${a.time}</span>
+            ${a.omschrijving ? '<div style="font-size: 12px; color: #555; margin: 4px 0;">' + a.omschrijving + '</div>' : ''}
+            <div style="font-size: 12px; color: #555; margin: 6px 0;">Komt: ${komt.length} · Kan niet: ${kanNiet.length} · Geen antwoord: ${geen.length}</div>
+            ${komt.map(m => rij(m, '#27AE60', 'Komt')).join('')}
+            ${kanNiet.map(m => rij(m, '#c0392b', 'Kan niet')).join('')}
+            ${geen.map(m => rij(m, '#999', 'Geen antwoord')).join('')}
+            <button onclick="mailAfspraak('${a.id}')" style="margin-top: 8px; margin-right: 6px; padding: 6px 12px; border: none; border-radius: 6px; background: #27AE60; color: white; cursor: pointer; font-size: 12px;">✉️ Mail uitnodiging</button>
+                        <button onclick="afsDelete('${a.id}')" style="margin-top: 8px; padding: 6px 12px; border: none; border-radius: 6px; background: #E74C3C; color: white; cursor: pointer; font-size: 12px;">Verwijder afspraak</button>
+        </div>`;
+    });
+    box.innerHTML = html;
+}
+
+// Luisteren naar afspraken en antwoorden
+db.ref(AFS_PATH).on('value', snap => {
+    afspraken = snap.val() || {};
+    renderAfsAdmin();
+    renderMyAfspraken();
+}, err => console.error('Afspraken lezen mislukt:', err));
+
+db.ref(ANT_PATH).on('value', snap => {
+    antwoorden = snap.val() || {};
+    renderAfsAdmin();
+    renderMyAfspraken();
+}, err => console.error('Antwoorden lezen mislukt:', err));
+
+// ===== HERINNERINGEN PER MAIL =====
+let memberHerinnering = {};
+
+function setMyHerinnering(value) {
+    if (!currentUser || !currentUser.id) return;
+    memberHerinnering[currentUser.id] = value;
+    db.ref('rooster/herinneringen/' + currentUser.id).set(value).catch(err => {
+        console.error('Herinnering opslaan mislukt:', err);
+        showModal('Fout', '❌ Opslaan van je herinnering is mislukt. Probeer het opnieuw.', [{ text: 'OK', action: closeModal }]);
+    });
+    renderTeamView();
+}
+
+function renderMyHerinnering() {
+    const maxBox = document.getElementById('myMaxBox');
+    if (!maxBox || !currentUser || !currentUser.id) return;
+    let box = document.getElementById('myHerinneringBox');
+    if (!box) {
+        box = document.createElement('div');
+        box.id = 'myHerinneringBox';
+        maxBox.insertAdjacentElement('afterend', box);
+    }
+    const huidig = memberHerinnering[currentUser.id] || 'beide';
+    const opties = [['beide', 'herinnering 1 dag én 1 week van tevoren'], ['1', 'herinnering 1 dag van tevoren'], ['7', 'herinnering 1 week van tevoren'], ['geen', 'geen herinnering']]
+        .map(([v, t]) => `<option value="${v}" ${huidig === v ? 'selected' : ''}>${t}</option>`).join('');
+    box.innerHTML = `
+        <div style="margin-top: 10px; padding: 10px; border-radius: 6px; background: #f8fbff; border: 1px solid #ddd;">
+            <label style="font-weight: bold; color: #2B5A7A;">Mail-herinnering voor mijn diensten:</label>
+            <select onchange="setMyHerinnering(this.value)" style="margin-left: 8px; padding: 6px;">${opties}</select>
+        </div>`;
+}
+
+db.ref('rooster/herinneringen').on('value', snap => {
+    memberHerinnering = snap.val() || {};
+    refreshAfterRemoteChange();
+}, err => console.error('Herinneringen lezen mislukt:', err));
 
 // Live luisteren naar wijzigingen
 Object.keys(DATA_PATHS).forEach(key => {
@@ -1109,16 +1500,23 @@ Object.keys(DATA_PATHS).forEach(key => {
         lastSynced[key] = JSON.parse(JSON.stringify(arr)); // echte kopie, geen gedeelde referentie
         if (key === 'team') { allTeam = arr; applyPhones(); }
         else if (key === 'services') allServices = arr;
-        else allBlockouts = arr;
+        else { allBlockouts = arr; checkNieuweBlockouts(arr); }
 
         loadedKeys[key] = true;
         if (!dataReady && Object.values(loadedKeys).every(Boolean)) {
             dataReady = true;
             console.log('✓ Data geladen uit Firebase');
             const savedEmail = sessionStorage.getItem('rooster_session_email');
+            const remembered = localStorage.getItem('rooster_remembered_user');
             if (savedEmail) {
                 const u = allTeam.find(m => m.email && m.email.toLowerCase() === savedEmail.toLowerCase());
                 if (u && u.role !== 'Pending') enterApp(u);
+            } else if (remembered && !sessionStorage.getItem('rooster_logged_out')) {
+                const r = JSON.parse(remembered);
+                document.getElementById('loginEmail').value = r.email;
+                document.getElementById('loginPin').value = r.pin;
+                document.getElementById('rememberMe').checked = true;
+                handleLogin();
             }
         }
         refreshAfterRemoteChange();
@@ -1164,6 +1562,8 @@ async function submitRegistration() {
     const lastName = document.getElementById('regLastName').value.trim();
     const email = document.getElementById('regEmail').value.trim().toLowerCase();
     const phone = document.getElementById('regPhone').value.trim();
+    const voorkeurRol = document.getElementById('regRol') ? document.getElementById('regRol').value : '';
+    const tweedeRol = document.getElementById('regRol2') ? document.getElementById('regRol2').value : '';
     const birthDate = document.getElementById('regBirthDate').value;
     const pin = document.getElementById('regPin').value.trim();
     
@@ -1199,6 +1599,8 @@ async function submitRegistration() {
         name: firstName + ' ' + lastName,
         email: email,
         phone: phone,
+        voorkeurRol: voorkeurRol,
+        tweedeRol: tweedeRol,
         birthDate: birthDate,
         pin: pin.toString(), // Zorg dat PIN een string is
         role: 'Pending',
@@ -1323,6 +1725,40 @@ window.addEventListener('storage', () => {
 });
 
 // Privacy-informatie (GDPR)
+// Handleiding voor nieuwe teamleden
+function showHandleiding() {
+    const stap = (titel, tekst) => `<div style="margin-bottom: 14px;"><strong style="color: #2B5A7A;">${titel}</strong><div style="margin-top: 4px; color: #333; line-height: 1.5;">${tekst}</div></div>`;
+    const inhoud = [
+        stap('0. Eerst installeren', 'Open de app in Chrome, Safari of Edge, niet in WhatsApp. <b>iPhone:</b> deelicoon, Zet op beginscherm. <b>Android:</b> drie puntjes, Installeren. <b>Computer:</b> installeerknop in de adresbalk.'),
+        stap('1. Registreren', 'Klik op het inlogscherm op <em>Registreer als team-lid</em>. Vul je naam, e-mail, telefoonnummer, geboortedatum en een PIN van vier cijfers in.'),
+        stap('2. Wachten op goedkeuring', 'Je kunt pas inloggen nadat de beheerder je heeft goedgekeurd. Je krijgt daarna een welkomstmail.'),
+        stap('3. Inloggen', 'Vul je e-mail en PIN in en klik op <em>Log in</em>. Vink <em>Onthoud mij op dit apparaat</em> aan als dat je eigen telefoon of computer is.'),
+        stap('4. Mijn diensten', 'Op het tabblad <em>Mijn diensten</em> zie je al je diensten, met datum, tijd en je rol. Staat er een notitie bij, dan lees je die daar.'),
+        stap('5. Beschikbaarheid', 'Op het tabblad <em>Beschikbaarheid</em> kies je een datum waarop je niet kunt. Vul altijd een reden in. Zo weet de planning wat er speelt.'),
+        stap('6. Wijzigen of terugdraaien', 'Heb je je bedacht? Verwijder de datum dan in de lijst onder Beschikbaarheid.'),
+        stap('7. Zelf je planning bekijken', 'Staat een datum waarop je niet kunt al in de planning? Dan krijg je een melding. Laat de beheerder dan weten dat je niet kunt komen.'),
+        stap('Mijn PIN of e-mail is kwijt', 'Neem contact op met de beheerder. Die kan je PIN opnieuw instellen.'),
+        stap('Privacy', 'Je gegevens worden alleen gebruikt voor de planning van het techniekteam. Zie <em>Privacy & GDPR</em> op het inlogscherm voor alles wat je moet weten.')
+    ].join('');
+
+    let overlay = document.getElementById('handleidingOverlay');
+    if (overlay) overlay.remove();
+    overlay = document.createElement('div');
+    overlay.id = 'handleidingOverlay';
+    overlay.innerHTML = `
+        <div style="position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 10001;">
+            <div style="background: white; border-radius: 12px; padding: 22px; width: 92%; max-width: 520px; max-height: 85vh; overflow-y: auto;">
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                    <img src="${document.querySelector('.login-box img') ? document.querySelector('.login-box img').src : ''}" alt="" style="width: 44px; height: 44px; border-radius: 10px;">
+                    <h2 style="margin: 0; color: #2B5A7A;">Handleiding</h2>
+                </div>
+                ${inhoud}
+                <button onclick="document.getElementById('handleidingOverlay').remove()" style="width: 100%; padding: 12px; margin-top: 8px; border: none; border-radius: 6px; background: #2B5A7A; color: white; font-weight: bold; cursor: pointer;">Sluiten</button>
+            </div>
+        </div>`;
+    document.body.appendChild(overlay);
+}
+
 function showPrivacy() {
     showModal('Privacy & GDPR', 'Welke gegevens: naam, e-mailadres, telefoonnummer, geboortedatum, PIN-code, rol, beschikbaarheid en notities. Waar: in een database van Google (Firebase), met servers in België. Wie beheert deze gegevens: Remko Meijer, beheerder van het techniekteam. Waarvoor: alleen voor de planning van het techniekteam. Bewaren: zolang je in het team zit. Je hebt het recht om je gegevens in te zien, te laten wijzigen of te laten verwijderen. Neem daarvoor contact op met de beheerder. Beveiliging: alleen de beheerder kan de planning wijzigen. Let op: de PIN-codes zijn nog niet afgeschermd voor iemand die de link kent. Daar wordt nog aan gewerkt.', [{ text: 'Sluiten', action: closeModal }]);
 }
@@ -1549,7 +1985,7 @@ function enterApp(user) {
         const allTabButtons = document.querySelectorAll('.tab-btn');
         allTabButtons.forEach(btn => {
             const onclick = btn.getAttribute('onclick');
-            if (onclick && onclick.includes("'services'")) {
+            if (onclick && (onclick.includes("'services'") || onclick.includes("'matrix'"))) {
                 btn.style.display = 'block';
             } else {
                 btn.style.display = 'none';
@@ -1660,7 +2096,9 @@ async function handleLogin() {
         localStorage.removeItem('rooster_remembered_user');
     }
     
+    sessionStorage.removeItem('rooster_logged_out');
     if (user.admin && !(await ensureAdminSignIn())) return;
+    if (user.editor && !user.admin && !(await ensureSignIn(user.email, 'de editor'))) return;
     enterApp(user);
 }
 
@@ -1697,6 +2135,7 @@ function biometricLogin() {
 
 function handleLogout() {
     sessionStorage.removeItem('rooster_session_email');
+    sessionStorage.setItem('rooster_logged_out', '1');
     currentUser = null;
     
     // Data blijft in geheugen; de live-verbinding houdt het actueel
@@ -1753,7 +2192,7 @@ function switchAdminTab(tab) {
 function renderRoleOverview() {
     const host = document.getElementById('roleOverview');
     if (!host) return;
-    const roles = ['Video', 'Geluid', 'Multimedia', 'Licht'];
+    const roles = ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'];
     const today = new Date();
     today.setHours(0, 0, 0, 0);
     const dates = [...new Set(allServices.map(s => s.date))]
@@ -1763,7 +2202,7 @@ function renderRoleOverview() {
         host.innerHTML = '<p style="color: #999;">Geen komende diensten.</p>';
         return;
     }
-    const members = allTeam.filter(m => !m.admin && m.role && m.role !== 'Pending');
+    const members = allTeam.filter(m => (!m.admin || (m.email || '').toLowerCase() === ADMIN_EMAIL) && m.role && m.role !== 'Pending');
     const label = r => r === 'Video' ? 'Video (livestream)' : r;
     const nameOf = email => {
         const m = allTeam.find(x => x.email === email);
@@ -1807,21 +2246,65 @@ function blockoutReason(email, date) {
     return b ? (b.reason || '') : '';
 }
 
+// Maandkeuze en mailknop boven de beschikbaarheidsmatrix
+function ensureMatrixBar() {
+    const content = document.getElementById('matrixContent');
+    if (!content || document.getElementById('matrixBar')) return;
+    const bar = document.createElement('div');
+    bar.id = 'matrixBar';
+    bar.style.display = 'flex';
+    bar.style.flexWrap = 'wrap';
+    bar.style.gap = '8px';
+    bar.style.alignItems = 'center';
+    bar.style.marginBottom = '10px';
+    const sel = document.createElement('select');
+    sel.id = 'matrixMaand';
+    sel.style.padding = '8px';
+    sel.onchange = () => renderAvailabilityMatrix();
+    const btn = document.createElement('button');
+    btn.textContent = '✉️ Mail deze maand';
+    btn.style.background = '#27AE60';
+    btn.style.fontSize = '12px';
+    btn.onclick = () => mailMaand(document.getElementById('matrixMaand').value);
+    bar.appendChild(sel);
+    bar.appendChild(btn);
+    content.parentElement.insertBefore(bar, content);
+}
+
+function updateMatrixMaandOpties() {
+    const sel = document.getElementById('matrixMaand');
+    if (!sel) return;
+    const huidig = sel.value;
+    const maanden = [...new Set(allServices.map(s => s.date.slice(0, 7)))].sort();
+    let opties = '<option value="">Kies maand</option>';
+    maanden.forEach(mm => {
+        const label = new Date(mm + '-01T00:00:00').toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
+        opties += `<option value="${mm}">${label}</option>`;
+    });
+    sel.innerHTML = opties;
+    sel.value = huidig || (document.getElementById('dienstMaand') ? document.getElementById('dienstMaand').value : '');
+}
+
 function renderAvailabilityMatrix() {
     const el = document.getElementById('matrixContent');
     if (!el) return;
+    const _oud = el.querySelector('div[style*="overflow-x"]');
+    const _sl = _oud ? _oud.scrollLeft : 0;
+    ensureMatrixBar();
+    updateMatrixMaandOpties();
     const today = new Date();
     today.setHours(0, 0, 0, 0);
+    const gekozenMaand = (document.getElementById('matrixMaand') || {}).value || '';
     const services = allServices
-        .filter(s => new Date(s.date + 'T00:00:00') >= today)
+        .filter(s => gekozenMaand ? s.date.slice(0, 7) === gekozenMaand : new Date(s.date + 'T00:00:00') >= today)
         .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))
-        .slice(0, 12);
+        .slice(0, 60);
     if (!services.length) {
         el.innerHTML = '<p style="color: #999;">Geen komende diensten.</p>';
         return;
     }
-    const people = allTeam.filter(m => !m.admin && m.role && m.role !== 'Pending');
-    const roles = ['Video', 'Geluid', 'Multimedia', 'Licht'];
+    const people = allTeam.filter(m => (!m.admin || (m.email || '').toLowerCase() === ADMIN_EMAIL) && m.role && m.role !== 'Pending');
+    const roles = ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'];
     const firstName = n => (n || '').split(' ')[0];
     const blockedOn = (email, date) => allBlockouts.some(b => b.email === email && b.date === date);
 
@@ -1839,14 +2322,20 @@ function renderAvailabilityMatrix() {
         const cells = services.map(s => {
             const key = s.date + '|' + s.time;
             const email = s.roles && s.roles[role];
+            const leerEmail = s.leerlingen && s.leerlingen[role];
+            const leerNaam = leerEmail ? ((allTeam.find(x => x.email === leerEmail) || {}).name || leerEmail) : '';
+            const leerLine = leerEmail ? `<br><small style="color: #7d6608; font-weight: normal;">+ ${firstName(leerNaam)} (opleiding)</small>` : '';
             if (!email) {
-                return `<td onclick="openMatrixPicker('${key}', '${role}')" style="padding: 8px; text-align: center; background: #fff5f5; color: #c0392b; font-weight: bold; cursor: pointer;">+ Nodig</td>`;
+                if (role === 'Senior' || role === 'Ondersteuning') {
+                    return `<td onclick="openMatrixPicker('${key}', '${role}')" style="padding: 8px; text-align: center; color: #aaa; cursor: pointer;">–${leerLine}</td>`;
+                }
+                return `<td onclick="openMatrixPicker('${key}', '${role}')" style="padding: 8px; text-align: center; background: #fff5f5; color: #c0392b; font-weight: bold; cursor: pointer;">+ Nodig${leerLine}</td>`;
             }
             const m = allTeam.find(x => x.email === email);
             const name = m ? firstName(m.name) : email;
             const blocked = blockedOn(email, s.date);
             return `<td onclick="openMatrixPicker('${key}', '${role}')" style="padding: 8px; text-align: center; cursor: pointer; background: ${blocked ? '#fff5f5' : '#f8fbff'};">
-                        <span style="color: ${blocked ? '#c0392b' : '#2B5A7A'}; font-weight: bold;">${blocked ? '⚠️ ' : ''}${name}</span>${blocked ? '<br><small style="color: #c0392b; font-weight: normal;">' + blockoutReason(email, s.date) + '</small>' : ''}
+                        <span style="color: ${blocked ? '#c0392b' : '#2B5A7A'}; font-weight: bold;">${blocked ? '⚠️ ' : ''}${name}</span>${blocked ? '<br><small style="color: #c0392b; font-weight: normal;">' + blockoutReason(email, s.date) + '</small>' : ''}${leerLine}
                     </td>`;
         }).join('');
         const label = role === 'Video' ? 'Video (livestream)' : role;
@@ -1861,33 +2350,45 @@ function renderAvailabilityMatrix() {
             </table>
         </div>
         <p style="font-size: 12px; color: #666; margin-top: 8px;">Tik op een cel om iemand in te plannen. ⚠️ = heeft aangegeven niet te kunnen.</p>`;
+    const _nw = el.querySelector('div[style*="overflow-x"]');
+    if (_nw) _nw.scrollLeft = _sl;
+
 }
 
 // ===== Persoon inplannen vanuit de matrix =====
-function openMatrixPicker(key, role) {
+function openMatrixPicker(key, role, mode, alle) {
     const idx = findServiceIndex(key);
     if (idx < 0) return;
     const s = allServices[idx];
+    const modus = mode === 'leerling' ? 'leerling' : 'ervaren';
+    const toonAlle = alle === true;
     const people = allTeam
-        .filter(m => !m.admin && m.role && m.role !== 'Pending')
+        .filter(m => (!m.admin || (m.email || '').toLowerCase() === ADMIN_EMAIL) && m.role && m.role !== 'Pending')
+        .filter(m => toonAlle || m.admin || kanRol(m, role))
         .sort((a, b) => {
             const aM = (a.role === role || a.role === 'Techniek Lead') ? 0 : 1;
             const bM = (b.role === role || b.role === 'Techniek Lead') ? 0 : 1;
             return aM - bM || (a.name || '').localeCompare(b.name || '');
         });
     window._matrixPeople = people;
+    window._matrixMode = modus;
 
     const d = new Date(s.date + 'T00:00:00').toLocaleDateString('nl-NL', { weekday: 'long', day: 'numeric', month: 'long' });
     const label = role === 'Video' ? 'Video (livestream)' : role;
-    let buttons = '';
+    const knop = (naam, actief, actie) => `<button onclick="${actie}" style="flex: 1; padding: 8px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; background: ${actief ? '#2B5A7A' : '#dfe8f0'}; color: ${actief ? 'white' : '#2B5A7A'};">${naam}</button>`;
+    let buttons = `<div style="display: flex; gap: 6px; margin-bottom: 10px;">
+        ${knop('Ervaren', modus === 'ervaren', `openMatrixPicker('${key}', '${role}', 'ervaren')`)}
+        ${knop('Opleiding', modus === 'leerling', `openMatrixPicker('${key}', '${role}', 'leerling')`)}
+    </div>`;
     people.forEach((m, i) => {
         const blocked = allBlockouts.some(b => b.email === m.email && b.date === s.date);
-        const roleNote = (m.role === role || m.role === 'Techniek Lead') ? '' : ' (' + m.role + ')';
-        buttons += `<button onclick="matrixPick('${key}', '${role}', ${i})" style="display: block; width: 100%; margin: 6px 0; padding: 10px; border: none; border-radius: 6px; text-align: left; cursor: pointer; background: ${blocked ? '#fff5f5' : '#f8fbff'}; color: #2B5A7A; font-weight: bold; border: 1px solid #ddd;">
+        const roleNote = m.admin ? ' (beheerder)' : ' (' + rollenVan(m).join(', ') + ')';
+        buttons += `<button onclick="matrixPick('${key}', '${role}', ${i})" style="display: block; width: 100%; margin: 6px 0; padding: 10px; border: 1px solid #ddd; border-radius: 6px; text-align: left; cursor: pointer; background: ${blocked ? '#fff5f5' : '#f8fbff'}; color: #2B5A7A; font-weight: bold;">
                     ${m.name}${roleNote}${blocked ? ' ⚠️ kan niet: ' + blockoutReason(m.email, s.date) : ''}
                 </button>`;
     });
     buttons += `<button onclick="matrixPick('${key}', '${role}', -1)" style="display: block; width: 100%; margin: 14px 0 6px; padding: 10px; border: none; border-radius: 6px; background: #E74C3C; color: white; font-weight: bold; cursor: pointer;">Plek leegmaken</button>`;
+    if (!toonAlle) buttons += `<button onclick="openMatrixPicker('${key}', '${role}', '${modus}', true)" style="display: block; width: 100%; margin: 6px 0; padding: 10px; border: 1px solid #2B5A7A; border-radius: 6px; background: white; color: #2B5A7A; font-weight: bold; cursor: pointer;">Toon ook andere leden</button>`;
     buttons += `<button onclick="closeMatrixPicker()" style="display: block; width: 100%; margin: 6px 0; padding: 10px; border: none; border-radius: 6px; background: #95A5A6; color: white; font-weight: bold; cursor: pointer;">Annuleren</button>`;
 
     let overlay = document.getElementById('matrixPicker');
@@ -1915,26 +2416,168 @@ function matrixPick(key, role, i) {
     if (idx < 0) { closeMatrixPicker(); return; }
     const s = allServices[idx];
     s.roles = s.roles || {};
+    s.leerlingen = s.leerlingen || {};
+    const modus = window._matrixMode || 'ervaren';
 
     if (i < 0) {
         s.roles[role] = '';
+        s.leerlingen[role] = '';
     } else {
         const m = (window._matrixPeople || [])[i];
         if (!m) return;
-        const otherRole = Object.keys(s.roles).find(r => r !== role && s.roles[r] === m.email);
-        if (otherRole) {
-            showModal('Let op', m.name + ' staat al op deze dienst als ' + otherRole + '.', [{ text: 'OK', action: closeModal }]);
+        const elders = [];
+        Object.keys(s.roles).forEach(r => {
+            if ((r !== role || modus === 'leerling') && s.roles[r] === m.email && r !== 'Senior' && r !== 'Ondersteuning' && role !== 'Senior' && role !== 'Ondersteuning') elders.push(r);
+        });
+        Object.keys(s.leerlingen).forEach(r => {
+            if ((r !== role || modus === 'ervaren') && s.leerlingen[r] === m.email) elders.push(r + ' (opleiding)');
+        });
+        if (elders.length) {
+            showModal('Let op', m.name + ' staat al op deze dienst als ' + elders.join(', ') + '.', [{ text: 'OK', action: closeModal }]);
             return;
         }
         const blocked = allBlockouts.some(b => b.email === m.email && b.date === s.date);
         if (blocked && !confirm(m.name + ' heeft aangegeven niet te kunnen op deze datum.\n\nToch inplannen?')) return;
-        s.roles[role] = m.email;
+        if (modus === 'ervaren' && role !== 'Senior' && role !== 'Ondersteuning') {
+            const maand = s.date.slice(0, 7);
+            const aantal = allServices.filter(x => x !== s && x.date.slice(0, 7) === maand &&
+                Object.entries(x.roles || {}).some(([r, e]) => e === m.email && r !== 'Senior' && r !== 'Ondersteuning')).length;
+            const max = Number(maxFor(m.id));
+            if (max > 0 && aantal + 1 > max && !confirm(m.name + ' draait deze maand al ' + aantal + ' keer. Het maximum is ' + max + '.\n\nToch inplannen?')) return;
+        }
+        if (modus === 'leerling') s.leerlingen[role] = m.email;
+        else s.roles[role] = m.email;
     }
 
     saveData('services', allServices);
     closeMatrixPicker();
     renderAvailabilityMatrix();
     renderServicesList();
+}
+
+// Op welke rollen is deze persoon op deze datum ingedeeld?
+function ingedeeldOp(email, date) {
+    const rollen = [];
+    allServices.filter(x => x.date === date).forEach(x => {
+        Object.entries(x.roles || {}).forEach(([r, e]) => {
+            if (e && e.toLowerCase() === (email || '').toLowerCase()) rollen.push(r);
+        });
+    });
+    return rollen;
+}
+
+// Melding als iemand een niet-beschikbaarheid meldt voor een dag waarop hij of zij al is ingedeeld
+function checkNieuweBlockouts(lijst) {
+    const bekend = window._bekendeBlockIds;
+    if (bekend && isAdminSignedIn()) {
+        lijst.filter(b => !bekend.has(b.id)).forEach(b => {
+            const rollen = ingedeeldOp(b.email, b.date);
+            if (!rollen.length) return;
+            const m = allTeam.find(x => x.email && x.email.toLowerCase() === (b.email || '').toLowerCase());
+            const naam = m ? m.name : b.email;
+            showModal('⚠️ Let op', naam + ' heeft ' + formatDutchDate(b.date) + ' niet beschikbaar gemeld. Die persoon staat op die dag ingedeeld als: ' + rollen.join(', ') + '.\n\nReden: ' + (b.reason || '–'), [{ text: 'OK', action: closeModal }]);
+        });
+    }
+    window._bekendeBlockIds = new Set(lijst.map(b => b.id));
+}
+
+// Overzicht: wie heeft wanneer en waarom aangegeven niet te kunnen
+function showBlockoutOverview() {
+    const naam = email => {
+        const m = allTeam.find(x => x.email && x.email.toLowerCase() === (email || '').toLowerCase());
+        return m ? m.name : email;
+    };
+    const lijst = [...allBlockouts].sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+    let rijen = '';
+    if (!lijst.length) {
+        rijen = '<p style="color: #999;">Er zijn nog geen block-outs.</p>';
+    } else {
+        const per = {};
+        lijst.forEach(b => { (per[b.date] = per[b.date] || []).push(b); });
+        Object.keys(per).forEach(datum => {
+            const dag = formatDutchDate(datum);
+            rijen += `<div style="margin: 12px 0 4px; font-weight: bold; color: #2B5A7A;">${dag} <span style="font-weight: normal; color: #888; font-size: 12px;">(${per[datum].length})</span></div>`;
+            per[datum].forEach(b => {
+                const gemaakt = b.created ? new Date(b.created).toLocaleString('nl-NL', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+                rijen += `<div style="padding: 6px 8px; margin: 3px 0; border-left: 3px solid #E74C3C; background: #fff5f5; border-radius: 4px;">
+                    <strong>${naam(b.email)}</strong>${ingedeeldOp(b.email, b.date).length ? ' <span style="color: #c0392b; font-size: 12px; font-weight: bold;">⚠️ ingedeeld als ' + ingedeeldOp(b.email, b.date).join(', ') + '</span>' : ''}
+                    <div style="font-size: 13px; color: #333;">${b.reason || '–'}</div>
+                    ${gemaakt ? `<div style="font-size: 11px; color: #888;">aangegeven op ${gemaakt}</div>` : ''}
+                </div>`;
+            });
+        });
+    }
+    let overlay = document.getElementById('blockoutOverview');
+    if (overlay) overlay.remove();
+    overlay = document.createElement('div');
+    overlay.id = 'blockoutOverview';
+    overlay.innerHTML = `
+        <div style="position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 10001;">
+            <div style="background: white; border-radius: 12px; padding: 20px; width: 92%; max-width: 480px; max-height: 85vh; overflow-y: auto;">
+                <h2 style="margin-top: 0; color: #2B5A7A;">Block-outs</h2>
+                ${rijen}
+                <button onclick="document.getElementById('blockoutOverview').remove()" style="width: 100%; padding: 12px; margin-top: 12px; border: none; border-radius: 6px; background: #2B5A7A; color: white; font-weight: bold; cursor: pointer;">Sluiten</button>
+            </div>
+        </div>`;
+    document.body.appendChild(overlay);
+}
+
+// Dienst-overzicht: wie draait welke rol, en wie kan niet
+function showDienstDetail(key) {
+    const idx = findServiceIndex(key);
+    if (idx < 0) return;
+    const s = allServices[idx];
+    const naam = email => {
+        const m = allTeam.find(x => x.email && x.email.toLowerCase() === (email || '').toLowerCase());
+        return m ? m.name : email;
+    };
+    const rollen = ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'];
+    const labelRol = r => r === 'Video' ? 'Video (livestream)' : r;
+    const niet = allBlockouts.filter(b => b.date === s.date);
+
+    let rijen = rollen.map(r => {
+        const e = s.roles && s.roles[r];
+        const l = s.leerlingen && s.leerlingen[r];
+        const tekst = e ? naam(e) : (r === 'Senior' || r === 'Ondersteuning' ? '–' : '<span style="color: #c0392b; font-weight: bold;">Nodig</span>');
+        const leer = l ? `<div style="font-size: 12px; color: #7d6608;">+ ${naam(l)} (opleiding)</div>` : '';
+        return `<div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee;">
+            <span style="color: #2B5A7A; font-weight: bold;">${labelRol(r)}</span>
+            <span style="text-align: right;">${tekst}${leer}</span>
+        </div>`;
+    }).join('');
+
+    const nietHtml = niet.length
+        ? niet.map(b => `<div style="font-size: 13px; padding: 3px 0;"><strong>${naam(b.email)}</strong>${b.reason ? ' – ' + b.reason : ''}</div>`).join('')
+        : '<div style="font-size: 13px; color: #888;">Niemand heeft zich afgemeld.</div>';
+
+    let overlay = document.getElementById('dienstDetail');
+    if (overlay) overlay.remove();
+    overlay = document.createElement('div');
+    overlay.id = 'dienstDetail';
+    overlay.innerHTML = `
+        <div style="position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 10001;">
+            <div style="background: white; border-radius: 12px; padding: 20px; width: 92%; max-width: 480px; max-height: 85vh; overflow-y: auto;">
+                <h2 style="margin-top: 0; color: #2B5A7A;">${s.desc || 'Dienst'}</h2>
+                <p style="color: #555; margin-top: 0;">${formatDutchDate(s.date)} • ${s.time} uur</p>
+                ${s.notes ? '<div style="background: #f0f8ff; padding: 8px; border-radius: 6px; border-left: 3px solid #2B5A7A; font-size: 13px; margin-bottom: 10px;">📝 ' + s.notes + '</div>' : ''}
+                <h3 style="color: #2B5A7A; margin: 12px 0 4px;">Wie draait</h3>
+                ${rijen}
+                <h3 style="color: #2B5A7A; margin: 14px 0 4px;">Niet beschikbaar</h3>
+                ${nietHtml}
+                <div style="display: flex; gap: 8px; margin-top: 16px;">
+                    <button onclick="openDienstInDiensten('${key}')" style="flex: 1; padding: 10px; border: none; border-radius: 6px; background: #2B5A7A; color: white; font-weight: bold; cursor: pointer;">Bewerk</button>
+                    <button onclick="document.getElementById('dienstDetail').remove()" style="flex: 1; padding: 10px; border: none; border-radius: 6px; background: #95A5A6; color: white; font-weight: bold; cursor: pointer;">Sluiten</button>
+                </div>
+            </div>
+        </div>`;
+    document.body.appendChild(overlay);
+}
+
+function openDienstInDiensten(key) {
+    const o = document.getElementById('dienstDetail');
+    if (o) o.remove();
+    switchAdminTab('services');
+    editService(key);
 }
 
 function renderAdminDashboard() {
@@ -1955,7 +2598,7 @@ function renderAdminDashboard() {
     const upcoming = allServices.filter(s => new Date(s.date) >= new Date()).slice(0, 5);
     document.getElementById('upcomingServices').innerHTML = upcoming.length ? 
         upcoming.map(s => `
-            <div class="service-card">
+            <div class="service-card" onclick="showDienstDetail('${s.date}|${s.time}')" style="cursor: pointer;">
                 <strong>${s.desc || 'Dienst'}</strong><br>
                 <small>${new Date(s.date).toLocaleDateString('nl-NL')} • ${s.time}</small>
             </div>
@@ -2002,6 +2645,7 @@ function renderRegistrationRequests() {
                     <small style="color: #666;">
                         Email: ${req.email}<br>
                         Telefoon: ${req.phone}<br>
+                        Voorkeur: ${req.voorkeurRol || '–'}${req.tweedeRol && req.tweedeRol !== 'Geen' ? ', tweede: ' + req.tweedeRol : ''}<br>
                         Geboortedatum: ${new Date(req.birthDate).toLocaleDateString('nl-NL')}<br>
                         Aangemeld: ${new Date(req.created).toLocaleDateString('nl-NL')}
                     </small>
@@ -2106,6 +2750,7 @@ function renderTeamList() {
                 <small style="color: #666;">
                     Email: ${member.email}<br>
                     Telefoon: ${member.phone || '–'}<br>
+                    ${member.voorkeurRol ? 'Voorkeur: ' + member.voorkeurRol + (member.tweedeRol && member.tweedeRol !== 'Geen' ? ', tweede: ' + member.tweedeRol : '') + '<br>' : ''}
                     Geboortedatum: ${member.birthDate ? new Date(member.birthDate).toLocaleDateString('nl-NL') : '–'}<br>
                     Rol: ${rolesText}
                 </small>
@@ -2133,28 +2778,209 @@ function renderTeamList() {
     document.getElementById('teamListAdmin').innerHTML = html || '<p style="color: #999;">Geen team-leden</p>';
 }
 
+// Eén mail naar alle ingedeelden van een dienst (adressen in BCC, dus niet zichtbaar voor elkaar)
+function mailAllForService(key) {
+    const idx = findServiceIndex(key);
+    if (idx < 0) return;
+    const s = allServices[idx];
+    const ingedeeld = Object.entries(s.roles || {})
+        .filter(([r, e]) => e)
+        .map(([r, e]) => ({ role: r, member: allTeam.find(m => m.email === e) }))
+        .filter(x => x.member);
+    Object.entries(s.leerlingen || {})
+        .filter(([r, e]) => e)
+        .forEach(([r, e]) => {
+            const mem = allTeam.find(m => m.email === e);
+            if (mem) ingedeeld.push({ role: r + ' (opleiding)', member: mem });
+        });
+    if (!ingedeeld.length) {
+        showModal('Let op', 'Er zijn nog geen ingedeelde personen bij deze dienst.', [{ text: 'OK', action: closeModal }]);
+        return;
+    }
+    const emails = [...new Set(ingedeeld.map(x => x.member.email))];
+    const dag = formatDutchDate(s.date);
+    const regels = ingedeeld.map(x => '- ' + x.member.name + ' (' + (x.role === 'Video' ? 'Video (livestream)' : x.role) + ')').join('\n');
+    const subject = 'Indeling ' + dag + ' om ' + s.time + ' uur';
+    const body =
+        'Beste teamleden,\n\n' +
+        'Hierbij de indeling voor ' + dag + ' om ' + s.time + ' uur' + (s.desc ? ' (' + s.desc + ')' : '') + ':\n\n' +
+        regels + '\n\n' +
+        (s.notes ? 'Let op: ' + s.notes + '\n\n' : '') +
+        'Kun je niet? Geef dit dan zo snel mogelijk door in de app, zodat we iemand anders kunnen zoeken.\n\n' +
+        'Met vriendelijke groet,\n' +
+        'Remko Meijer';
+    const link = 'mailto:?cc=techniek%40kijkomhoog.com&bcc=' + encodeURIComponent(emails.join(',')) +
+        '&subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+    window.location.href = link;
+}
+
+// Alle rollen van een lid: hoofdrol, voorkeur bij aanmelding, tweede rol, en extra bekwaamheden
+function rollenVan(m) {
+    const kandidaten = [m.role, m.voorkeurRol, m.tweedeRol].concat(Array.isArray(m.bekwaam) ? m.bekwaam : []);
+    const geldig = ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning', 'Techniek Lead'];
+    return [...new Set(kandidaten.filter(x => x && geldig.includes(x)))];
+}
+
+// Mag deze persoon op deze rol? (Techniek Lead kan overal; Senior/Ondersteuning alleen die rol)
+function kanRol(m, role) {
+    const rollen = rollenVan(m);
+    if (rollen.includes('Techniek Lead')) return true;
+    return rollen.includes(role);
+}
+
+// Diensten-tabblad: vaste balk met maandkeuze en de knop om een dienst toe te voegen
+function servicesFiltered() {
+    const m = (document.getElementById('dienstMaand') || {}).value || '';
+    return allServices.slice()
+        .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))
+        .filter(s => !m || s.date.slice(0, 7) === m);
+}
+
+function updateMaandOpties() {
+    const sel = document.getElementById('dienstMaand');
+    if (!sel) return;
+    const huidig = sel.value;
+    const maanden = [...new Set(allServices.map(s => s.date.slice(0, 7)))].sort();
+    let opties = '<option value="">Alle maanden</option>';
+    maanden.forEach(mm => {
+        const label = new Date(mm + '-01T00:00:00').toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
+        opties += `<option value="${mm}">${label}</option>`;
+    });
+    sel.innerHTML = opties;
+    sel.value = huidig;
+}
+
+function ensureDienstBar() {
+    const tab = document.getElementById('servicesTab');
+    if (!tab) return;
+    let bar = document.getElementById('dienstBar');
+    if (!bar) {
+        bar = document.createElement('div');
+        bar.id = 'dienstBar';
+        bar.style.position = 'sticky';
+        bar.style.top = '0';
+        bar.style.zIndex = '50';
+        bar.style.background = '#f8fbff';
+        bar.style.padding = '8px 0';
+        bar.style.display = 'flex';
+        bar.style.flexWrap = 'wrap';
+        bar.style.gap = '8px';
+        bar.style.alignItems = 'center';
+        const sel = document.createElement('select');
+        sel.id = 'dienstMaand';
+        sel.style.padding = '8px';
+        sel.onchange = () => renderServicesList();
+        bar.appendChild(sel);
+        const mb = document.createElement('button');
+        mb.id = 'dienstMaandMail';
+        mb.textContent = '✉️ Mail deze maand';
+        mb.style.background = '#27AE60';
+        mb.style.fontSize = '12px';
+        mb.onclick = () => mailMaand(document.getElementById('dienstMaand').value);
+        bar.appendChild(mb);
+        tab.insertBefore(bar, tab.firstChild);
+        // De knoppen verhuizen naar de balk
+        tab.querySelectorAll(':scope > button').forEach(b => {
+            b.style.marginBottom = '0';
+            bar.appendChild(b);
+        });
+    }
+    updateMaandOpties();
+}
+
 function renderServicesList() {
-    const html = allServices.map((s, idx) => `
-        <div class="service-card">
-            <div style="display: flex; justify-content: space-between; align-items: start; gap: 10px;">
-                <div style="flex: 1;">
-                    <strong>${s.desc || 'Dienst'}</strong><br>
-                    <small style="color: #666;">${new Date(s.date).toLocaleDateString('nl-NL')} • ${s.time}</small><br>
-                    ${s.roles ? Object.entries(s.roles).map(([role, email]) => {
-                        const person = allTeam.find(m => m.email.toLowerCase() === email.toLowerCase());
-                        return `<small><strong>${role}:</strong> ${person?.name || '–'}</small><br>`;
-                    }).join('') : ''}
-                    ${s.notes ? `<div style="background: #f0f8ff; padding: 8px; border-radius: 4px; margin-top: 8px; border-left: 3px solid #2B5A7A; font-size: 12px;"><strong>📝</strong> ${s.notes}</div>` : ''}
+    ensureDienstBar();
+    const open = window._openRegels || (window._openRegels = new Set());
+    const rollen = ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'];
+    const naam = e => {
+        const m = e ? allTeam.find(x => x.email && x.email.toLowerCase() === e.toLowerCase()) : null;
+        return m ? m.name : '';
+    };
+    const html = servicesFiltered().map(s => {
+        const key = s.date + '|' + s.time;
+        const id = 'dRegel_' + (s.date + s.time).replace(/[^0-9A-Za-z]/g, '');
+        const samenvatting = rollen.map(r => { const n = naam(s.roles && s.roles[r]); return n ? n.split(' ')[0] : null; })
+            .filter(Boolean).join(', ') || 'nog niemand ingedeeld';
+        const details = rollen.map(r => {
+            const n = naam(s.roles && s.roles[r]);
+            const l = naam(s.leerlingen && s.leerlingen[r]);
+            return `<div style="font-size: 13px; padding: 2px 0;"><strong>${r === 'Video' ? 'Video (livestream)' : r}:</strong> ${n || '<span style="color: #c0392b;">–</span>'}${l ? ' <span style="color: #7d6608;">+ ' + l + ' (opleiding)</span>' : ''}</div>`;
+        }).join('');
+        return `
+        <div style="border: 1px solid #ddd; border-left: 4px solid #2B5A7A; border-radius: 8px; margin: 6px 0; background: white;">
+            <div onclick="toggleDienstRegel('${id}')" style="padding: 10px; cursor: pointer; display: flex; justify-content: space-between; gap: 8px;">
+                <div>
+                    <strong>${formatDutchDate(s.date)}</strong> • ${s.time} <span style="color: #666;">${s.desc || ''}</span>
+                    <div style="font-size: 12px; color: #555;">${samenvatting}</div>
                 </div>
-                <div style="display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end;">
-                    <button onclick="editService('${s.date}|${s.time}')" style="padding: 6px 12px; font-size: 12px;">Bewerk</button>
-                    <button class="danger" onclick="deleteService('${s.date}|${s.time}')" style="padding: 6px 12px; font-size: 12px;">Verwijder</button>
+                <span style="color: #2B5A7A; font-size: 18px;">▾</span>
+            </div>
+            <div id="${id}" style="display: ${open.has(id) ? 'block' : 'none'}; padding: 0 10px 10px;">
+                ${details}
+                ${s.notes ? '<div style="background: #f0f8ff; padding: 8px; border-radius: 4px; margin-top: 6px; font-size: 12px;"><strong>📝</strong> ' + s.notes + '</div>' : ''}
+                <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;">
+                    <button onclick="mailAllForService('${key}')" style="padding: 6px 12px; font-size: 12px; background: #27AE60;">✉️ Mail ingedeelden</button>
+                    <button onclick="editService('${key}')" style="padding: 6px 12px; font-size: 12px;">Bewerk</button>
+                    <button class="danger" onclick="deleteService('${key}')" style="padding: 6px 12px; font-size: 12px;">Verwijder</button>
                 </div>
             </div>
-        </div>
-    `).join('');
-    
+        </div>`;
+    }).join('');
     document.getElementById('servicesListAdmin').innerHTML = html || '<p style="color: #999;">Geen diensten</p>';
+    if (document.getElementById('matrixContent')) renderAvailabilityMatrix();
+}
+
+// Uitklappen van één dienst; blijft open na verversen
+function toggleDienstRegel(id) {
+    const open = window._openRegels || (window._openRegels = new Set());
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (open.has(id)) { open.delete(id); el.style.display = 'none'; }
+    else { open.add(id); el.style.display = 'block'; }
+}
+
+// Eén mail naar iedereen die in een maand ingedeeld is
+function mailMaand(maand) {
+    if (!maand) {
+        showModal('Let op', 'Kies eerst een maand.', [{ text: 'OK', action: closeModal }]);
+        return;
+    }
+    const diensten = allServices.filter(s => s.date.slice(0, 7) === maand)
+        .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+    const emails = new Set();
+    const naam = e => { const m = allTeam.find(x => x.email && x.email.toLowerCase() === e.toLowerCase()); return m ? m.name : e; };
+    const blokken = diensten.map(s => {
+        const kop = formatDutchDate(s.date) + ' om ' + s.time + ' uur' + (s.desc ? ' (' + s.desc + ')' : '') + ':';
+        const regels = [];
+        Object.entries(s.roles || {}).forEach(([r, e]) => {
+            if (!e) return;
+            emails.add(e.toLowerCase());
+            regels.push('- ' + naam(e) + ' (' + (r === 'Video' ? 'Video (livestream)' : r) + ')');
+        });
+        Object.entries(s.leerlingen || {}).forEach(([r, e]) => {
+            if (!e) return;
+            emails.add(e.toLowerCase());
+            regels.push('- ' + naam(e) + ' (' + r + ', opleiding)');
+        });
+        return kop + '\n' + (regels.length ? regels.join('\n') : '- nog niemand ingedeeld') + '\n';
+    }).join('\n');
+    if (!emails.size) {
+        showModal('Let op', 'Er zijn in deze maand nog geen ingedeelde personen.', [{ text: 'OK', action: closeModal }]);
+        return;
+    }
+    const maandLabel = new Date(maand + '-01T00:00:00').toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
+    const subject = 'Indeling ' + maandLabel;
+    const body =
+        'Beste teamleden,\n\n' +
+        'Hierbij de indeling voor ' + maandLabel + ':\n\n' +
+        blokken + '\n' +
+        'Kun je niet? Geef dit dan zo snel mogelijk door in de app, zodat we iemand anders kunnen zoeken.\n\n' +
+        'Met vriendelijke groet,\n' +
+        'Remko Meijer';
+    window.location.href = 'mailto:?cc=techniek%40kijkomhoog.com&bcc=' + encodeURIComponent([...emails].join(',')) +
+        '&subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
 }
 
 // Zet of haalt de eigen blokkering voor één dienst (één tik)
@@ -2314,7 +3140,25 @@ function renderTeamView() {
             }, 800);
         }
     }
+    renderMyMax();
+    renderMyHerinnering();
+    renderMyAfspraken();
     showTeamTab(currentTeamTab);
+}
+
+function renderMyMax() {
+    const box = document.getElementById('myMaxBox');
+    if (!box || !currentUser || !currentUser.id) return;
+    const huidig = Number(maxFor(currentUser.id));
+    let opties = '';
+    [[0, 'geen maximum'], [1, '1 keer per maand'], [2, '2 keer per maand'], [3, '3 keer per maand'], [4, '4 keer per maand']].forEach(([v, t]) => {
+        opties += `<option value="${v}" ${huidig === v ? 'selected' : ''}>${t}</option>`;
+    });
+    box.innerHTML = `
+        <div style="padding: 10px; border-radius: 6px; background: #f8fbff; border: 1px solid #ddd;">
+            <label style="font-weight: bold; color: #2B5A7A;">Ik wil maximaal draaien:</label>
+            <select onchange="setMyMax(this.value)" style="margin-left: 8px; padding: 6px;">${opties}</select>
+        </div>`;
 }
 
 function saveReminderSettings() {
@@ -2495,7 +3339,7 @@ function addService() {
     }
     
     const roles = {};
-    ['Video', 'Geluid', 'Multimedia', 'Licht'].forEach(role => {
+    ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'].forEach(role => {
         roles[role] = '';
     });
     
@@ -2528,6 +3372,11 @@ function addService() {
         }
     }
     
+    if (!servicesToAdd.length) {
+        showModal('Let op', 'Op deze datum en tijd staat al een dienst. Er is niets toegevoegd. Kies een andere tijd, of bewerk de bestaande dienst.', [{ text: 'OK', action: closeModal }]);
+        return;
+    }
+
     // Voeg allemaal toe
     allServices = allServices.concat(servicesToAdd);
     allServices.sort((a, b) => new Date(a.date + ' ' + a.time) - new Date(b.date + ' ' + b.time));
@@ -2585,13 +3434,13 @@ function editService(key) {
             <label>📝 Notitie voor teamleden</label>
             <textarea id="editNotes" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; font-family: inherit; resize: vertical; min-height: 60px;">${s.notes || ''}</textarea>
         </div>
-        ${['Video', 'Geluid', 'Multimedia', 'Licht'].map(role => {
+        ${['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'].map(role => {
             // Display name met extra info voor Video
             const displayRole = role === 'Video' ? 'Video (livestream)' : role;
             // Voeg alle leden toe die deze rol hebben, plus Techniek Lead
             // Alle goedgekeurde leden tonen; leden met deze rol eerst
             const roleMembers = teamMembers
-                .filter(m => m.role !== 'Pending')
+                .filter(m => m.role !== 'Pending' && kanRol(m, role))
                 .sort((a, b) => {
                     const aMatch = (a.role === role || a.role === 'Techniek Lead') ? 0 : 1;
                     const bMatch = (b.role === role || b.role === 'Techniek Lead') ? 0 : 1;
@@ -2602,7 +3451,7 @@ function editService(key) {
                     <label>${displayRole}</label>
                     <select id="role_${role}">
                         <option value="">-- Selecteer --</option>
-                        ${roleMembers.map(m => `<option value="${m.email}" ${s.roles[role] === m.email ? 'selected' : ''}>${m.name}</option>`).join('')}
+                        ${roleMembers.map(m => `<option value="${m.email}" ${s.roles[role] === m.email ? 'selected' : ''}>${m.name} (${rollenVan(m).join(', ')})</option>`).join('')}
                     </select>
                 </div>
             `;
@@ -2629,7 +3478,7 @@ async function saveServiceEdit(key) {
     allServices[idx].desc = document.getElementById('editDesc').value;
     allServices[idx].notes = document.getElementById('editNotes').value.trim();
     
-    ['Video', 'Geluid', 'Multimedia', 'Licht'].forEach(role => {
+    ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'].forEach(role => {
         allServices[idx].roles[role] = document.getElementById('role_' + role).value;
     });
     
@@ -2641,7 +3490,7 @@ async function saveServiceEdit(key) {
     // Nieuw ingedeelde personen: mail aanbieden
     const service = allServices[idx];
     const buttons = [];
-    ['Video', 'Geluid', 'Multimedia', 'Licht'].forEach(role => {
+    ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'].forEach(role => {
         const email = service.roles[role];
         if (email && email !== oldRoles[role]) {
             const member = allTeam.find(m => m.email === email);
@@ -2746,7 +3595,7 @@ function editTeamMember(email) {
     const member = allTeam.find(m => m.email.toLowerCase() === email.toLowerCase());
     
     // Menu met opties
-    const options = prompt('Wat wil je doen?\n1 = Status wijzigen\n2 = PIN resetten\n3 = Rol instellen', '1');
+    const options = prompt('Wat wil je doen?\n1 = Status wijzigen\n2 = PIN resetten\n3 = Rol instellen\n4 = Extra bekwaamheden', '1');
     
     if (options === '1') {
         const newStatus = prompt('Status:\n(leeg = geen)\n\nopties:\nexpert = Expert\ngood = Goed\ncompetent = Competent\nbeginner = Beginner\ntraining = In Training\nspecialized = Gespecialiseerd\nreserve = Reserve\nunsuitable = Niet Geschikt', member.status || '');
@@ -2757,14 +3606,22 @@ function editTeamMember(email) {
             renderAdminDashboard();
         }
     } else if (options === '3') {
-        const choice = prompt(member.name + ' - kies een rol:\n1 = Video (livestream)\n2 = Geluid\n3 = Multimedia\n4 = Licht\n5 = Techniek Lead\n6 = Geen rol', '');
-        const map = { '1': 'Video', '2': 'Geluid', '3': 'Multimedia', '4': 'Licht', '5': 'Techniek Lead', '6': 'Geen rol' };
+        const choice = prompt(member.name + ' - kies een rol:\n1 = Video (livestream)\n2 = Geluid\n3 = Multimedia\n4 = Licht\n5 = Techniek Lead\n6 = Geen rol\n7 = Senior (regisseur)\n8 = Ondersteuning', '');
+        const map = { '1': 'Video', '2': 'Geluid', '3': 'Multimedia', '4': 'Licht', '5': 'Techniek Lead', '6': 'Geen rol', '7': 'Senior', '8': 'Ondersteuning' };
         if (choice && map[choice.trim()]) {
             member.role = map[choice.trim()];
             saveData('team', allTeam);
             renderTeamList();
             renderAdminDashboard();
         }
+    } else if (options === '4') {
+        const geldig = ['Video', 'Geluid', 'Multimedia', 'Licht', 'Senior', 'Ondersteuning'];
+        const huidig = (Array.isArray(member.bekwaam) ? member.bekwaam : []).join(', ');
+        const invoer = prompt(member.name + ' - extra bekwaamheden (komma gescheiden).\n\nKies uit: ' + geldig.join(', '), huidig);
+        if (invoer === null) return;
+        member.bekwaam = invoer.split(',').map(x => x.trim()).filter(x => geldig.includes(x));
+        saveData('team', allTeam);
+        renderTeamList();
     } else if (options === '2') {
         const newPin = prompt('Nieuwe PIN voor ' + member.name + ':', '');
         if (newPin !== null && newPin.trim() !== '') {
@@ -2939,5 +3796,8 @@ function resetAllData() {
 }
 </script>
 
+<div style="text-align: center; font-size: 11px; color: #cfe3f2; padding: 14px 10px 24px; opacity: 0.85;">
+    © 2026 Remko Meijer &amp; Claude · Stichting Kijk Omhoog · Logo: Stichting Kijk Omhoog
+</div>
 </body>
 </html>
